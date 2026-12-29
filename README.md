@@ -103,3 +103,16 @@ To turn off the managed stack from another terminal, run the following command f
 ```
 
 To uninstall, remove the manager’s `config-file` line, then delete the manager’s data directory and clone.
+
+## Project map
+
+| Path | Purpose |
+|---|---|
+| `docs/` | Documentation |
+| `shaders/` | Project directory |
+| `ghostty-shaders` | Project file |
+| `preview.py` | Source code |
+| `shader_library.py` | Source code |
+| `shader_renderer.py` | Source code |
+| `test_library.py` | Source code |
+| `test_preview.py` | Source code |
